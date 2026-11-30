@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>1860 News</title>
+<meta name="description" content="Inoffizielle Fan-App: News, Spielplan, Spieltag und Tabelle rund um den TSV 1860 München">
+<meta name="theme-color" content="#1E6FA8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="1860 News">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="head">
+  <button class="info-btn" data-go="info" aria-label="Info">i</button>
+  <div class="title">
+    <h1>1860 NEWS</h1>
+    <p>Die Löwen auf einen Blick</p>
+  </div>
+  <img class="logo" src="icons/logo.svg" alt="Logo" data-go="info">
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="news" class="sel">📰 News</button>
+  <button data-tab="plan">📅 Spielplan</button>
+  <button data-tab="round">⚽ Spieltag</button>
+  <button data-tab="table">📊 Tabelle</button>
+</nav>
+
+<main id="main"></main>
+
+<div id="install" class="install hidden">
+  <b>Als App aufs iPhone:</b> unten in Safari auf <span class="ios-share">⬆︎ Teilen</span> tippen →
+  <b>„Zum Home-Bildschirm“</b>.
+  <button id="install-close" aria-label="Schließen">✕</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
